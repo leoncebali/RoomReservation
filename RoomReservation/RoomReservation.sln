@@ -1,0 +1,23 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomReservation", "RoomReservation\RoomReservation.csproj", "{BF51B103-9FED-4F37-A8A1-B1185A005A25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomReservation.Tests", "RoomReservation.Tests\RoomReservation.Tests.csproj", "{D07C7746-642E-463E-9204-68A4AFC3AD8D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF51B103-9FED-4F37-A8A1-B1185A005A25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF51B103-9FED-4F37-A8A1-B1185A005A25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF51B103-9FED-4F37-A8A1-B1185A005A25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF51B103-9FED-4F37-A8A1-B1185A005A25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D07C7746-642E-463E-9204-68A4AFC3AD8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D07C7746-642E-463E-9204-68A4AFC3AD8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D07C7746-642E-463E-9204-68A4AFC3AD8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D07C7746-642E-463E-9204-68A4AFC3AD8D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
